@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — страница не найдена · supa.dog</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<style>
+:root {
+  --bg: #191d25;
+  --fg: #e9e6f0;
+  --fg-dim: rgba(233,230,240,0.62);
+  --fg-faint: rgba(233,230,240,0.38);
+  --primary: #C68DFF;
+  --secondary: #CBE857;
+  --surface: rgba(198,141,255,0.07);
+  --surface-2: rgba(203,232,87,0.06);
+  --border: rgba(198,141,255,0.16);
+  --border-hi: rgba(203,232,87,0.25);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--fg); }
+body {
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  background:
+    radial-gradient(1100px 500px at 18% -8%, rgba(198,141,255,0.20), transparent 60%),
+    radial-gradient(900px 480px at 110% 30%, rgba(203,232,87,0.10), transparent 60%),
+    var(--bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  letter-spacing: -0.01em;
+}
+.card {
+  max-width: 540px;
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: 40px 32px;
+  text-align: center;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 24px 60px -24px rgba(0,0,0,0.6);
+}
+.code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 5.5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+.icon {
+  font-size: 56px;
+  color: var(--primary);
+  background: rgba(124,77,255,0.18);
+  width: 76px; height: 76px;
+  border-radius: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+h1 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+p {
+  color: var(--fg-dim);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+.btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.92rem;
+  border: 1px solid transparent;
+  transition: 0.18s;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--on-primary, #1b1026);
+  border-color: transparent;
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 20px -8px rgba(198,141,255,0.6); }
+.btn-ghost {
+  background: var(--surface-2);
+  color: var(--fg);
+  border-color: var(--border-hi);
+}
+.btn-ghost:hover { background: var(--surface); }
+.btn .material-symbols-rounded { font-size: 18px; }
+.path {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  color: var(--fg-faint);
+  background: var(--surface-2);
+  padding: 4px 10px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  word-break: break-all;
+  max-width: 100%;
+}
+.site-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--fg-faint);
+  margin-bottom: 18px;
+  padding: 4px 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+.site-tag .dot { color: var(--primary); font-size: 10px; }
+@media (max-width: 480px) {
+  .code { font-size: 4rem; }
+  .card { padding: 32px 24px; }
+  .btns .btn { flex: 1 1 100%; justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="site-tag"><span class="dot">▲</span><span>supa.dog</span></div>
+  <div class="icon"><span class="material-symbols-rounded">home</span></div>
+  <div class="code">404</div>
+  <h1>Страница не найдена</h1>
+  <p>Здесь нет того, что ты ищешь. Может, попробуешь главную?</p>
+  <div class="path" id="pathBox">/</div>
+  <div class="btns">
+    <a href="/" class="btn btn-primary">
+      <span class="material-symbols-rounded">home</span>
+      на главную
+    </a>
+    <a href="https://supa.dog" class="btn btn-ghost">
+      <span class="material-symbols-rounded">arrow_back</span>
+      на supa.dog
+    </a>
+  </div>
+</div>
+
+<script>
+document.getElementById('pathBox').textContent = location.pathname + location.search;
+</script>
+
+</body>
+</html>

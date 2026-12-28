@@ -1,0 +1,76 @@
+@font-face{font-family:Orbit;src:url(/inter-latin.woff2);font-weight:400 800;font-display:swap}
+@font-face{font-family:Orbit;src:url(/inter-cyrillic.woff2);font-weight:400 800;font-display:swap;unicode-range:U+0400-052F}
+@font-face{font-family:OrbitIcons;src:url(/orbit-icons.woff2);font-display:block}
+body.supa-network .material-symbols-rounded{font-family:OrbitIcons;font-weight:400;font-style:normal;text-transform:none;letter-spacing:normal;line-height:1;display:inline-block;white-space:nowrap;font-size:21px;max-width:1.15em;overflow:hidden;vertical-align:middle;flex-shrink:0}
+html[data-theme]{
+  --font-display:Orbit,system-ui,sans-serif;--font-body:var(--font-display);
+  --primary:#a899ff;--secondary:#a899ff;--primary-2:#6561f4;--sn-glow-a:color-mix(in srgb,#6561f4 22%,transparent);
+  --sn-glow-b:color-mix(in srgb,#a899ff 9%,transparent);--border-hi:color-mix(in srgb,#a899ff 39%,transparent);
+  --surface-2:color-mix(in srgb,#a899ff 7%,transparent);
+}
+html[data-theme=dark]{--bg:#090b12;--surface:#141722;--sn-surface:#141722df;--sn-surface-hi:#1b2030;--fg-dim:#bdc4d6;--fg-faint:#949db3}
+html[data-theme=light]{--primary:color-mix(in srgb,#6561f4 66%,#101630);--secondary:var(--primary);--sn-glow-a:color-mix(in srgb,#6561f4 10%,transparent)}
+body.supa-network::after{display:none}
+body.supa-network::before{background:radial-gradient(ellipse at 75% 18%,var(--sn-glow-a),transparent 44%),
+  radial-gradient(ellipse at 10% 12%,var(--sn-glow-b),transparent 40%),
+  radial-gradient(var(--border) .8px,transparent 1px) 0 0/24px 24px}
+body.supa-network .container{max-width:1100px;min-width:0}
+body.supa-network .hero,.sync-title{position:relative;isolation:isolate;padding:50px 0 60px}
+body.supa-network .hero::after,.sync-title::after{
+  content:"";position:absolute;pointer-events:none;right:0;top:50%;width:36%;height:100%;
+  background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20320%22%20fill%3D%22none%22%20stroke%3D%22%23a899ff%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%0A%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23a899ff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236561f4%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22b%22%20cx%3D%22.28%22%20cy%3D%22.2%22%20r%3D%22.92%22%3E%3Cstop%20stop-color%3D%22%23a899ff%22/%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%236561f4%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23161330%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22160%22%20r%3D%22119%22%20opacity%3D%22.22%22%20stroke-dasharray%3D%222%207%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22160%22%20r%3D%22136%22%20opacity%3D%22.22%22%20stroke-dasharray%3D%222%207%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22160%22%20r%3D%22153%22%20opacity%3D%22.22%22%20stroke-dasharray%3D%222%207%22/%3E%3Cpath%20d%3D%22M56%20102h10m-5%20-5v10%22%20opacity%3D%22.8%22/%3E%3Cpath%20d%3D%22M318%20228h10m-5%20-5v10%22%20opacity%3D%22.8%22/%3E%3Cpath%20d%3D%22M290%2056h10m-5%20-5v10%22%20opacity%3D%22.8%22/%3E%3Cpath%20d%3D%22M106%20263h10m-5%20-5v10%22%20opacity%3D%22.8%22/%3E%3Cg%20transform%3D%22rotate%28-20%20200%20160%29%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22160%22%20r%3D%22103%22%20fill%3D%22url%28%23b%29%22%20fill-opacity%3D%22.72%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2298.15882117840081%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%2276%22%20rx%3D%2259.60704656330491%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2283.52875042061959%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%2297%22%20rx%3D%2281.48619514985344%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2260.741880986124734%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22118%22%20rx%3D%2294.04786015641186%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2232.02875042061958%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22139%22%20rx%3D%22100.83650132764424%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%220.2%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%22103.0%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2232.02875042061958%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22181%22%20rx%3D%22100.83650132764424%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2260.741880986124734%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22202%22%20rx%3D%2294.04786015641186%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2283.52875042061959%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22223%22%20rx%3D%2281.48619514985344%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%2298.15882117840081%22%20ry%3D%22103%22%20stroke%3D%22%23fff%22%20opacity%3D%22.32%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22244%22%20rx%3D%2259.60704656330491%22%20ry%3D%2210%22%20stroke%3D%22%23fff%22%20opacity%3D%22.24%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%22177%22%20ry%3D%2248%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22160%22%20rx%3D%22166%22%20ry%3D%2239%22%20opacity%3D%22.48%22/%3E%3Ccircle%20cx%3D%2237%22%20cy%3D%22179%22%20r%3D%2214%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.46%22/%3E%3Ccircle%20cx%3D%22345%22%20cy%3D%22132%22%20r%3D%229%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.46%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2297%22%20cy%3D%2252%22%20r%3D%2210%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.46%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22258%22%20r%3D%2217%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.46%22/%3E%3C/svg%3E") center/contain no-repeat;z-index:-1;transform:translateY(-50%);
+}
+body.supa-home .hero::after{top:58%}
+body.supa-network .hero :is(.subtitle,.author,.hero-actions),.sync-title .subtitle{max-width:62%}
+body.supa-network .hero h1,.sync-title h1{font:800 clamp(42px,6.1vw,76px)/1.07 var(--font-display);letter-spacing:-.062em;text-shadow:none;margin:18px 0 20px}
+body.supa-home .hero h1{font-size:clamp(54px,8.5vw,110px)}
+body.supa-network .hero .subtitle,.sync-title .subtitle{font-size:clamp(16px,1.45vw,19px);line-height:1.58;color:var(--fg-dim);text-wrap:pretty}
+body.supa-network .hero .author{margin:12px 0 24px}
+body.supa-network :is(.primary-btn,.scroll-btn,.glass-btn.filled),body.supa-network .hero .scroll-btn{
+  color:#0a0b14;background:linear-gradient(112deg,#a899ff,color-mix(in srgb,#a899ff 72%,white));
+  box-shadow:0 6px 24px var(--sn-glow-b);border:0;font-weight:700;min-height:48px;border-radius:14px
+}
+body.supa-network .primary-btn .material-symbols-rounded{color:inherit}
+body.supa-network :is(.primary-btn,.scroll-btn,.glass-btn.filled):hover{background:color-mix(in srgb,#a899ff 80%,white);color:#090b12;transform:translateY(-2px)}
+body.supa-network :is(.chip,.live-dot,.section-title .material-symbols-rounded){border-color:var(--border-hi);color:var(--primary)}
+body.supa-network .hero-actions{gap:9px;flex-wrap:wrap}
+body.supa-network .hero-actions>*{padding-inline:15px}
+body.supa-network .proj-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:none;border:0;box-shadow:none;padding:0;backdrop-filter:none}
+body.supa-network .proj-list .proj-item{min-width:0;background:var(--sn-surface);border:1px solid var(--border);padding:21px 18px;transition:background .22s,transform .22s,border-color .22s}
+body.supa-network .proj-item:hover,body.supa-network :is(.endpoint-card,.stat-card,.tool-card):hover{border-color:var(--border-hi);transform:translateY(-3px);background:var(--sn-surface-hi)}
+body.supa-network .proj-item>*{min-width:0;overflow-wrap:anywhere}
+body.supa-network .proj-item .material-symbols-rounded{min-width:1em}
+.rtw-page .sync-title{padding:42px 0 55px}
+body.rtw-page .topbar{max-width:1100px;justify-content:space-between;margin-bottom:24px}
+.rtw-page .room-row .glass-btn{justify-content:center}
+body.supa-network .proj-list .proj-icon{flex-shrink:0;background:linear-gradient(140deg,var(--sn-glow-a),var(--surface-2));border:1px solid var(--border-hi);color:var(--primary)}
+.rtw-page .sync-title h1{font-size:clamp(34px,5.25vw,68px)}
+.rtw-page .container:has(#videoSection:not([style*="display:none"]):not([style*="display: none"])) .sync-title{display:none}
+.rtw-page .room-card{border:1px solid var(--border-hi);padding:clamp(18px,3vw,34px)}
+.rtw-page .room-info{background:var(--surface-2);border-color:var(--border)}
+.rtw-page input:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--sn-glow-b)}
+@media(max-width:850px){
+  body.supa-network .proj-list{grid-template-columns:minmax(0,1fr)}
+  body.supa-network .hero,.rtw-page .sync-title{padding:18px 0 34px}
+  body.supa-network .hero h1,.sync-title h1{font-size:clamp(30px,8vw,56px)}
+  body.supa-home .hero h1{font-size:clamp(40px,11vw,74px)}
+  body.supa-network .hero :is(.subtitle,.author,.hero-actions),.sync-title .subtitle{max-width:none}
+  body.supa-network .hero::after,.rtw-page .sync-title::after{width:26%;height:92px;top:63px;right:-4px;opacity:.85}
+  body.supa-home .hero::after{top:112px}
+  .rtw-page .sync-title::after{top:40px;height:68px}
+  body.supa-network .hero-actions>*{min-height:46px}
+  body.supa-network .proj-list .proj-item{padding:14px 11px}
+  .rtw-page .page-title{display:none}
+  .rtw-page .brand .logo-text{display:inline}
+  .rtw-page .topbar-right{margin-left:auto}
+  .rtw-page .name-input{width:min(30vw,140px)}
+  .rtw-page .room-row{display:grid;grid-template-columns:1fr 1fr}
+  .rtw-page #roomInput{grid-column:span 2;width:100%;min-width:0}
+  .rtw-page .room-row button{min-width:0;padding:10px 6px}
+}
+@media(prefers-reduced-motion:no-preference){
+  body.supa-network .hero::after,.sync-title::after{animation:orbit-float 6s ease-in-out infinite alternate}
+  body.supa-network .hero h1,.sync-title h1{animation:orbit-enter .55s ease-out}
+  @keyframes orbit-float{from{transform:translateY(-53%) rotate(-3deg)}to{transform:translateY(-47%) rotate(3deg)}}
+  @keyframes orbit-enter{from{opacity:0;transform:translateY(12px)}}
+}

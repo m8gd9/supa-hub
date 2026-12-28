@@ -1,0 +1,9 @@
+.local/
+.env
+.env.*
+node_modules/
+*.log
+*.sqlite*
+*.db*
+*.pem
+*.key
