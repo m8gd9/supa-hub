@@ -1,39 +1,39 @@
 # supa-hub
 
-Каталог личных сервисов supa.dog и минимальный фронтенд для Cobalt.
+catalog of personal supa.dog services and a minimal frontend for cobalt.
 
-## Что внутри
+## what's inside
 
-- `apps/home` — статическая главная с каталогом сервисов, поиском, фильтрами и статусами.
-- `apps/cobalt` — веб-интерфейс Cobalt (отдельный upstream-проект: https://github.com/imputnet/cobalt, AGPL-3.0).
-- `server` — раздача статики, прокси `/api/cobalt`, выдача временных ссылок на скачивание и `/api/status`.
-- `tests/status.test.js` — тест формирования статусов.
+- `apps/home` — static home page with the service catalog, search, filters and statuses.
+- `apps/cobalt` — cobalt web interface (separate upstream project: https://github.com/imputnet/cobalt, agpl-3.0).
+- `server` — static file serving, `/api/cobalt` proxy, temporary download links and `/api/status`.
+- `tests/status.test.js` — status formatting test.
 
-## Запуск
+## running
 
-Требуется Node.js 20.19+.
+requires node.js 20.19+.
 
 ```bash
-npm start                 # главная и Cobalt на localhost
-npm run status            # отдельный HTTP-эндпоинт /api/status
+npm start                 # home page and Cobalt on localhost
+npm run status            # standalone HTTP endpoint /api/status
 npm test
-npm run build             # сборка статики в .local/release
+npm run build             # build static files into .local/release
 ```
 
-## Настройки
+## configuration
 
-Все параметры читаются из окружения (`server/config.js`):
+all parameters are read from the environment (`server/config.js`):
 
-| Переменная | По умолчанию | Назначение |
+| variable | default | purpose |
 | --- | --- | --- |
-| `HOME_PORT`, `COBALT_PORT`, `STATUS_PORT`, `MEDIA_PORT`, `GATEWAY_PORT` | `3191`–`3196` | Порты локальных серверов |
-| `BIND_HOST` | `127.0.0.1` | Интерфейс прослушивания |
-| `COBALT_API_URL` | `http://127.0.0.1:9000` | Адрес API Cobalt |
-| `COBALT_PUBLIC_ORIGIN` | `https://cobalt.supa.dog` | Публичный origin Cobalt для проверки Origin и ссылок `/tunnel` |
-| `COBALT_GATEWAY_HOST` | `cobalt.supa.dog` | Host для режима `--gateway` |
-| `STATUS_TARGETS` | `[]` | JSON-массив проверок: `[{"host":"music.supa.dog","url":"https://music.supa.dog/health","mode":"health"}]` |
+| `HOME_PORT`, `COBALT_PORT`, `STATUS_PORT`, `MEDIA_PORT`, `GATEWAY_PORT` | `3191`–`3196` | ports for local servers |
+| `BIND_HOST` | `127.0.0.1` | listen interface |
+| `COBALT_API_URL` | `http://127.0.0.1:9000` | cobalt api address |
+| `COBALT_PUBLIC_ORIGIN` | `https://cobalt.supa.dog` | public cobalt origin for origin checks and `/tunnel` links |
+| `COBALT_GATEWAY_HOST` | `cobalt.supa.dog` | host for `--gateway` mode |
+| `STATUS_TARGETS` | `[]` | json array of checks: `[{"host":"music.supa.dog","url":"https://music.supa.dog/health","mode":"health"}]` |
 
-Пример:
+example:
 
 ```bash
 export COBALT_API_URL=http://127.0.0.1:9000
@@ -42,9 +42,9 @@ export STATUS_TARGETS='[{"host":"music.supa.dog","url":"https://music.supa.dog/h
 npm start
 ```
 
-Без `STATUS_TARGETS` статусы не опрашиваются, а `/api/status` возвращает `{}`.
+without `STATUS_TARGETS`, no checks are polled and `/api/status` returns `{}`.
 
-## Каталог
+## catalog
 
-Список сервисов лежит в `server/catalog.json`, шаблон главной — в `apps/home/index.html`.
-Cobalt в этом репозитории не изменяется; его лицензия и исходники доступны в отдельном репозитории `m8gd9/cobalt`.
+the service list lives in `server/catalog.json`, the home page template in `apps/home/index.html`.
+cobalt is not modified in this repository; its license and sources are available in the separate `m8gd9/cobalt` repository.
